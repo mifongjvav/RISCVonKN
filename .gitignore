@@ -1,0 +1,21 @@
+build/
+build64/
+dist/
+
+__pycache__/
+*.pyc
+*.log
+
+# Generated run snapshots
+go-leaf.json
+go-vm.json
+*.snap.json
+
+# NekoC native CLI (download separately; see README)
+tools/nekoc/nekoc.exe
+tools/nekoc/nekoc
+tools/nekoc/frontend/node_modules/
+
+node_modules/
+.venv/
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "riscvonkn",
+  "version": "0.4.0",
+  "private": true,
+  "description": "RV32IMAC / RV64IMAC user-mode interpreters written in the NekoC TypeScript subset",
+  "scripts": {
+    "build": "python tools/build.py",
+    "build64": "python tools/build64.py",
+    "test": "python tools/run_tests.py",
+    "test64": "python tools/run_tests64.py",
+    "fuzz": "python tools/fuzz.py --count 24 --n 150",
+    "fuzz64": "python tools/fuzz64.py --count 18 --n 160",
+    "smoke": "python tools/run_case.py tests/smoke.S --compare --ticks 10",
+    "demo": "python tools/run_case.py examples/hello.S --compare --ticks 10",
+    "demo64": "python tools/run_case64.py examples64/hello.S --compare --ticks 10",
+    "go-leaf": "python tools/build_go_leaf.py",
+    "go-vm": "python tools/run_go_vm.py"
+  }
+}
